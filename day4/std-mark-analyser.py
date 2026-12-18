@@ -41,3 +41,5 @@ print("Probability of passing:",p)
 
 print("Covariance:",np.cov(study, marks))
 print("Correlation:",np.corrcoef(study,marks))
+
+print("HELLO WORLD")
